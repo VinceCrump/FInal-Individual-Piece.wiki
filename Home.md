@@ -1,3 +1,1 @@
-Welcome to the Lidar-Range-Sensor wiki!
-
-For the Final Individual Project, I plan to create an automated toy car which can navigate through obstacles automatically through using the Lidar Range Sensor to detect objects in front of it and use an Arduino Uno R3 board as its microcontroller. The toy car will have a motor and wheels, The Lidar Sensor to detect objects, Arduino for the microcontroller, and a battery for its power source. 
+For the Final Individual Project, I plan to discuss how I created and implemented the Servo and LCD functions for our group pinball machine.
