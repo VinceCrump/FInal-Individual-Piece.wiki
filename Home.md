@@ -1,1 +1,1 @@
-For the Final Individual Project, I plan to discuss how I created and implemented the Servo and LCD functions for our group pinball machine.
+![image](https://github.com/VinceCrump/FInal-Individual-Piece/assets/119617364/67bb7bcf-cef7-4bce-8a59-c5cd6caf1fe1)
